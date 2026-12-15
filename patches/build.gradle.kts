@@ -12,18 +12,19 @@ plugins {
 
 group = "app.template"
 
+
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
-        license = "GPLv3"
+        name = "FlowTok"
+        description = "Customization patches for TikTok"
+        source = "https://github.com/wonderfulgd/FlowTok-Patches"
+        author = "wonderfulgd"
+        contact = "GitHub Issues"
+        website = "https://github.com/wonderfulgd/FlowTok-Patches"
+        license = "GPL-3.0"
     }
 }
+
 
 // Separate configuration so gson is available at runtime for the
 // generatePatchesList task but never bundled into the APK.
